@@ -5,7 +5,7 @@ export const SITE_TAGLINE = "Thermal Printer Label Roll Compatibility & Cost-Per
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   location: "Lima, Peru",
   email: "info@charlielingan.com",
 };

@@ -12,9 +12,21 @@ export default function Footer() {
             calculators for retail stores, offices, and small warehouses.
           </p>
           <p className="mt-4 text-xs text-[#94a3b8]">
-            Owner: {LEGAL_OWNER.name} ({LEGAL_OWNER.location})
+            This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline underline-offset-2 transition hover:text-[#f59e0b]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
-          <p className="text-xs text-[#94a3b8]">Contact: {LEGAL_OWNER.email}</p>
+          <p className="mt-1 text-xs text-[#94a3b8]">
+            Contact:{" "}
+            <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">
+              {LEGAL_OWNER.email}
+            </a>
+          </p>
         </div>
 
         <div>
@@ -83,8 +95,8 @@ export default function Footer() {
 
       <div className="border-t border-[#1e293b] py-5 text-center text-[11px] text-[#94a3b8]">
         <div className="mx-auto max-w-6xl px-4">
-          © {new Date().getFullYear()} {SITE_DOMAIN} — Operated by {LEGAL_OWNER.name}. As an Amazon
-          Associate, we earn from qualifying purchases.
+          © {new Date().getFullYear()} {SITE_DOMAIN}. As an Amazon Associate, we earn from
+          qualifying purchases.
         </div>
       </div>
     </footer>
